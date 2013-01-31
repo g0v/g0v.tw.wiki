@@ -1,0 +1,1 @@
+Welcome to the g0v.tw wiki!
