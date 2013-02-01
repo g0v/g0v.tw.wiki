@@ -4,7 +4,7 @@ g0v 網頁的 [所有成果](http://g0v.tw/works.html) 擺放了若干專案的�
 
 ## 自行更改
 
-若您有本專案 commit 權限，就直接 commit 吧！checkout 下來之後會有一個 [works.md](g0v.tw/blob/gh-pages/works.md)，修改之後 push 到 branch gh-pages 即可。
+若您有本專案 commit 權限，就直接 commit 吧！checkout 下來之後會有一個 [works.md](../blob/gh-pages/works.md)，修改之後 push 到 branch gh-pages 即可。
 
 ## 發出新的 issue
 
@@ -24,3 +24,7 @@ g0v 網頁的 [所有成果](http://g0v.tw/works.html) 擺放了若干專案的�
  * 協調者
 
     通常會是專案發起人，或是大家一致推舉的成員。g0v 主張去中心化，但若您的專案裡頭有這樣一位不怕麻煩的成員，由他出面整合大家的意見，或是作為聯絡的窗口也不錯。
+
+## 自動產生
+
+正在計畫如何自動產生專案訊息，讓各專案只要在固定位置放上 json 檔，讓我們用 script 自動 parse。相關討論請見 [issue#1](../issues/1)
