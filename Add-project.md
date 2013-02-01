@@ -2,6 +2,8 @@ g0v 網頁的 [所有成果](http://g0v.tw/works.html) 擺放了若干專案的�
 
 目前是以工人智慧的方式手動編輯。若您的專案與 g0v 相關，願意也希望擺上網頁，歡迎用以下方式更動。若現有列表的資訊有誤或不足，也麻煩以相同方式告知我們
 
+**秉持著開放的精神，欲參與的專案的程式碼、文件等等，必須是 [OSI-approved licenses](http://opensource.org/licenses/index.html)**
+
 ## 自行更改
 
 若您有本專案 commit 權限，就直接 commit 吧！checkout 下來之後會有一個 [works.md](../blob/gh-pages/works.md)，修改之後 push 到 branch gh-pages 即可。
