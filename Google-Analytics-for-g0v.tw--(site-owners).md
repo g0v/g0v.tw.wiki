@@ -1,4 +1,6 @@
-這篇將簡述在 *.g0v.tw 裡設定 Google Analytics 的方法
+這篇將簡述在 *.g0v.tw 裡設定 Google Analytics 的方法。
+
+如果你是 g0v.tw 的 Google Analytics 管理員，你想看的可能會是[另一篇](https://github.com/g0v/g0v.tw/wiki/Google-Analytics-for-g0v.tw-%28Admin%29)。
 
 ## What's Google Analytics?
 
