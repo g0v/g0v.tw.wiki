@@ -1,5 +1,7 @@
 這篇簡述擁有 g0v.tw 中 Google Analytics 管理權限的人可能要做的事 -- 誰叫你要打倒村長？（攤手）
 
+如果你是某個 *.g0v.tw 網站的站長，你想看的可能是[另一篇](https://github.com/g0v/g0v.tw/wiki/Google-Analytics-for-g0v.tw-%28site-owners%29)
+
 ## 我們的 GA 設定分組方式
 
 為了將各個 subdomain 的流量集合在一起（這樣，我們以後可以更容易瞭解「跨站」時的使用行為，藉以改進網站），網站的所有流量將先流入「原始資料」這個主要 profile，接著設定這個 profile 的「分身」，並利用篩選器將各網站獨立的流量拉出來看。舉四個 profiles 做說明：
