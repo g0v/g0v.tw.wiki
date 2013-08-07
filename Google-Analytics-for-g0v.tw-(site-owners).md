@@ -34,3 +34,7 @@
 ## 我想要知道 blah blah...
 
 如果您不熟悉 Google Analytics，但有興趣透過網站分析瞭解使用資料，歡迎與 BobChao 討論： bobchao at gmail dot com
+
+## 不過，我網站的網址不是 *.g0v.tw 耶...
+
+當然你獨立申請一個 Google Analytics 帳號，自己分析也是很好的。不過如果你願意的話，非 *.g0v.tw 的流量統計也是可以整合進 g0v.tw 的 Google Analytics，不過... 這些需求比較複雜，先不寫了，目前先找 NPC bobchao 處理吧 XD 
